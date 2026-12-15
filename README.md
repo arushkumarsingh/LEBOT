@@ -32,4 +32,5 @@ Every step gets a note in `docs/` and a row in the log below.
 
 ## Notes
 
+- `docs/LEARNING_PLAN.md`: the full 3-week learning plan (day-by-day, methodology, risks, progress tracker).
 - `docs/00-concepts.md`: what a policy, an action chunk and ACT are, and why latency matters.

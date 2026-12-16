@@ -29,6 +29,7 @@ Every step gets a note in `docs/` and a row in the log below.
 | Day | What | Result |
 | --- | --- | --- |
 | 0 | Repo + concepts note | see `docs/00-concepts.md` |
+| 1A | Env setup on Mac, inspect ACT shapes | see `docs/day01-baseline.md` |
 
 ## Notes
 

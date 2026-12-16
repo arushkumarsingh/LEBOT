@@ -1,0 +1,9 @@
+[project]
+name = "lebot"
+version = "0.1.0"
+description = "Learning project: low-latency inference runtime around a pretrained robot policy (ACT)"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "lerobot[aloha]==0.7.1",
+]

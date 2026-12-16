@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.engine
+*.onnx
+*.nsys-rep
+*.mp4
+outputs/
+hf_cache/
+build/
